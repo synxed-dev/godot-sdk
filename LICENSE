@@ -1,0 +1,9 @@
+Synxed SDK Licence
+
+Copyright (c) 2026 Synxed. All rights reserved.
+
+1. You may use this software development kit ("the SDK"), unmodified, in a game or app to connect it to the Synxed service, and distribute it as part of that game or app in compiled or packaged form. If the source of that game or app is public, its repository may also contain the SDK's files, unmodified and together with this licence, which applies to everyone who gets the SDK that way.
+2. You may not modify, reverse engineer, or redistribute the SDK's source on its own, or use the SDK with any service other than Synxed.
+3. The Synxed service is governed by the terms you accept in the Synxed portal. This licence ends if those terms end.
+4. The SDK is provided "as is", without warranty of any kind. To the extent the law allows, Synxed is not liable for any damage arising from its use.
+5. Parts of the SDK are third-party software under their own licences, listed in THIRD-PARTY-NOTICES.
